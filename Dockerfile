@@ -7,7 +7,7 @@ COPY frontend/ ./
 RUN npm run build
 
 # ---- 2. the app: Python API that also serves the built front end -------------------
-FROM python:3.13-slim
+FROM python:3.15-slim
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     MT_DATA_DIR=/data \
